@@ -1,0 +1,65 @@
+# Python specific
+*.pyc
+__pycache__/
+.Python/
+venv/
+.venv/
+.env/
+env/
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Streamlit specific (old - no longer used)
+.streamlit/cache/
+.streamlit/local_data/
+app.py
+pages_ui/
+
+# Node.js / Frontend specific
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+frontend/.cache/
+frontend/.parcel-cache/
+
+# IDE specific files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+
+# Operating System specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+.Trash-*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Jupyter Notebook specific (if used)
+.ipynb_checkpoints/
+
+# Database files (if local, e.g., SQLite)
+*.db
+*.sqlite3
+
+# Dev containers
+.devcontainer/
+
+# Docker
+.dockerignore
